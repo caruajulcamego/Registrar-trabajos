@@ -1,0 +1,22 @@
+{
+  "name": "Registrar Trabajos",
+  "short_name": "Trabajos Laborales",
+  "description": "Control de Trabajos diarios y semanales",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ff7a00",
+  "theme_color": "#ff0000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "kavita.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "kavita.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
